@@ -4,16 +4,28 @@
     {
       "year": 2026,
       "theme": {
-        "hideTitle": false
+        "hideTitle": true
       },
       "title": "Welcom to Minsk",
       "blocks": [
         {
-          "image": "/images/uploads/0.jpg"
+          "image": "/images/uploads/0-копия.webp"
+        },
+        {
+          "image": "/images/uploads/1.jpg"
+        },
+        {
+          "image": "/images/uploads/2.jpg"
+        },
+        {
+          "image": "/images/uploads/3.jpg"
+        },
+        {
+          "image": "/images/uploads/4.jpg"
         }
       ],
       "tags": "Illustration · Poster",
-      "cover": "/images/uploads/0.jpg"
+      "cover": "/images/uploads/0-копия.webp"
     }
   ],
   "app": [],
