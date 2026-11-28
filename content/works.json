@@ -6,12 +6,14 @@
       "theme": {
         "hideTitle": false
       },
-      "title": "Welcom to Минск",
+      "title": "Welcom to Minsk",
       "blocks": [
         {
-          "image": "/images/uploads/0-копия.webp"
+          "image": "/images/uploads/0.jpg"
         }
-      ]
+      ],
+      "tags": "Illustration · Poster",
+      "cover": "/images/uploads/0.jpg"
     }
   ],
   "app": [],
