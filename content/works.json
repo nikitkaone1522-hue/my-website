@@ -1,0 +1,26 @@
+{
+  "web": [],
+  "grafic": [],
+  "app": [],
+  "packing": [
+    {
+      "title": "Freak Energy",
+      "year": 2026,
+      "tags": "Packaging · Illustration · 3D",
+      "cover": "/images/uploads/freak-cover.webp",
+      "theme": {
+        "bg": "#07040c",
+        "ink": "#f0e4c9",
+        "shadow": "#b000e0",
+        "border": "rgba(240,228,201,.35)",
+        "hideTitle": true
+      },
+      "blocks": [
+        {
+          "image": "/images/uploads/freak-case.webp",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

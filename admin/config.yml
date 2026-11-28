@@ -1,0 +1,134 @@
+# Админка портфолио (Decap CMS). Откройте  https://ВАШ-САЙТ/admin
+backend:
+  name: github
+  repo: ВАШ-НИК-НА-GITHUB/ИМЯ-РЕПОЗИТОРИЯ     # <-- замените на свой
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+locale: ru
+
+collections:
+  - name: works
+    label: "Работы"
+    files:
+      - name: works
+        label: "Все работы по направлениям"
+        file: content/works.json
+        fields:
+          - label: "Web design"
+            name: web
+            widget: list
+            required: false
+            summary: "{{title}}"
+            fields:
+              - { label: "Название", name: title, widget: string }
+              - { label: "Год", name: year, widget: number, value_type: int, default: 2026 }
+              - { label: "Теги (через точку)", name: tags, widget: string, required: false, hint: "Например: Packaging · Illustration · 3D" }
+              - { label: "Обложка для карточки", name: cover, widget: image, required: false, hint: "Вертикальная, пропорции 4:5. Если не добавить, сайт нарисует заглушку." }
+              - label: "Картинки работы"
+                name: blocks
+                widget: list
+                required: false
+                hint: "Одна длинная картинка ИЛИ несколько блоков. Под каждым можно написать подпись."
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Картинка", name: image, widget: image }
+                  - { label: "Подпись под картинкой", name: caption, widget: string, required: false }
+              - label: "Оформление страницы (необязательно)"
+                name: theme
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { label: "Цвет фона", name: bg, widget: color, required: false }
+                  - { label: "Цвет текста", name: ink, widget: color, required: false }
+                  - { label: "Цвет тени рамки", name: shadow, widget: color, required: false }
+                  - { label: "Скрыть большой заголовок (если название уже есть в картинке)", name: hideTitle, widget: boolean, default: false, required: false }
+          - label: "Graphic design"
+            name: grafic
+            widget: list
+            required: false
+            summary: "{{title}}"
+            fields:
+              - { label: "Название", name: title, widget: string }
+              - { label: "Год", name: year, widget: number, value_type: int, default: 2026 }
+              - { label: "Теги (через точку)", name: tags, widget: string, required: false, hint: "Например: Packaging · Illustration · 3D" }
+              - { label: "Обложка для карточки", name: cover, widget: image, required: false, hint: "Вертикальная, пропорции 4:5. Если не добавить, сайт нарисует заглушку." }
+              - label: "Картинки работы"
+                name: blocks
+                widget: list
+                required: false
+                hint: "Одна длинная картинка ИЛИ несколько блоков. Под каждым можно написать подпись."
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Картинка", name: image, widget: image }
+                  - { label: "Подпись под картинкой", name: caption, widget: string, required: false }
+              - label: "Оформление страницы (необязательно)"
+                name: theme
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { label: "Цвет фона", name: bg, widget: color, required: false }
+                  - { label: "Цвет текста", name: ink, widget: color, required: false }
+                  - { label: "Цвет тени рамки", name: shadow, widget: color, required: false }
+                  - { label: "Скрыть большой заголовок (если название уже есть в картинке)", name: hideTitle, widget: boolean, default: false, required: false }
+          - label: "App design"
+            name: app
+            widget: list
+            required: false
+            summary: "{{title}}"
+            fields:
+              - { label: "Название", name: title, widget: string }
+              - { label: "Год", name: year, widget: number, value_type: int, default: 2026 }
+              - { label: "Теги (через точку)", name: tags, widget: string, required: false, hint: "Например: Packaging · Illustration · 3D" }
+              - { label: "Обложка для карточки", name: cover, widget: image, required: false, hint: "Вертикальная, пропорции 4:5. Если не добавить, сайт нарисует заглушку." }
+              - label: "Картинки работы"
+                name: blocks
+                widget: list
+                required: false
+                hint: "Одна длинная картинка ИЛИ несколько блоков. Под каждым можно написать подпись."
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Картинка", name: image, widget: image }
+                  - { label: "Подпись под картинкой", name: caption, widget: string, required: false }
+              - label: "Оформление страницы (необязательно)"
+                name: theme
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { label: "Цвет фона", name: bg, widget: color, required: false }
+                  - { label: "Цвет текста", name: ink, widget: color, required: false }
+                  - { label: "Цвет тени рамки", name: shadow, widget: color, required: false }
+                  - { label: "Скрыть большой заголовок (если название уже есть в картинке)", name: hideTitle, widget: boolean, default: false, required: false }
+          - label: "Packing design"
+            name: packing
+            widget: list
+            required: false
+            summary: "{{title}}"
+            fields:
+              - { label: "Название", name: title, widget: string }
+              - { label: "Год", name: year, widget: number, value_type: int, default: 2026 }
+              - { label: "Теги (через точку)", name: tags, widget: string, required: false, hint: "Например: Packaging · Illustration · 3D" }
+              - { label: "Обложка для карточки", name: cover, widget: image, required: false, hint: "Вертикальная, пропорции 4:5. Если не добавить, сайт нарисует заглушку." }
+              - label: "Картинки работы"
+                name: blocks
+                widget: list
+                required: false
+                hint: "Одна длинная картинка ИЛИ несколько блоков. Под каждым можно написать подпись."
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Картинка", name: image, widget: image }
+                  - { label: "Подпись под картинкой", name: caption, widget: string, required: false }
+              - label: "Оформление страницы (необязательно)"
+                name: theme
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { label: "Цвет фона", name: bg, widget: color, required: false }
+                  - { label: "Цвет текста", name: ink, widget: color, required: false }
+                  - { label: "Цвет тени рамки", name: shadow, widget: color, required: false }
+                  - { label: "Скрыть большой заголовок (если название уже есть в картинке)", name: hideTitle, widget: boolean, default: false, required: false }
