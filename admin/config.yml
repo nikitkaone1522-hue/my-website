@@ -1,7 +1,7 @@
 # Админка портфолио (Decap CMS). Откройте  https://ВАШ-САЙТ/admin
 backend:
   name: github
-  repo: ВАШ-НИК-НА-GITHUB/ИМЯ-РЕПОЗИТОРИЯ     # <-- замените на свой
+  repo: nikitkaone1522-hue/my-website     # <-- замените на свой
   branch: main
 
 media_folder: images/uploads
