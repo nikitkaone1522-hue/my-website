@@ -1,6 +1,19 @@
 {
   "web": [],
-  "grafic": [],
+  "grafic": [
+    {
+      "year": 2026,
+      "theme": {
+        "hideTitle": false
+      },
+      "title": "Welcom to Минск",
+      "blocks": [
+        {
+          "image": "/images/uploads/0-копия.webp"
+        }
+      ]
+    }
+  ],
   "app": [],
   "packing": [
     {
