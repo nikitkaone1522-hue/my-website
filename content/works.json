@@ -6,10 +6,22 @@
       "theme": {
         "hideTitle": true
       },
-      "title": "Welcom to Minsk",
+      "title": "Welcom to Минск",
       "blocks": [
         {
-          "image": "/images/uploads/minsk-one.jpg"
+          "image": "/images/uploads/0-копия.webp"
+        },
+        {
+          "image": "/images/uploads/1.jpg"
+        },
+        {
+          "image": "/images/uploads/2.jpg"
+        },
+        {
+          "image": "/images/uploads/3.jpg"
+        },
+        {
+          "image": "/images/uploads/4.jpg"
         }
       ],
       "tags": "Illustration · Poster",
