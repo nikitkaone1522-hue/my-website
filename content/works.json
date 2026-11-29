@@ -26,6 +26,29 @@
       ],
       "tags": "Illustration · Poster",
       "cover": "/images/uploads/0-копия.webp"
+    },
+    {
+      "year": 2025,
+      "theme": {
+        "hideTitle": true
+      },
+      "title": "Poster",
+      "tags": "Poster · illustration",
+      "cover": "/images/uploads/5.jpg",
+      "blocks": [
+        {
+          "image": "/images/uploads/5.jpg"
+        },
+        {
+          "image": "/images/uploads/6.jpg"
+        },
+        {
+          "image": "/images/uploads/8.jpg"
+        },
+        {
+          "image": "/images/uploads/7.jpg"
+        }
+      ]
     }
   ],
   "app": [],
